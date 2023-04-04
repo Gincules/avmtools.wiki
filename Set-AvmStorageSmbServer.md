@@ -1,0 +1,108 @@
+# Set-AvmStorageSmbServer
+## Synopsis
+Action: SetSMBServer  
+Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
+Status: ✅  
+Remote access: ✅  
+Required rights: 🔧
+
+## Description
+This function enables or disabled the SMB server.  
+<br />
+
+**Input:**  
+| Data type | Variable     | Example or Description |
+|-----------|--------------|------------------------|
+| Boolean   | NewSMBEnable | `0 (default value)`    |
+
+<br />
+
+**Output:**  
+| Data type | Variable | Example                                     |
+|-----------|----------|---------------------------------------------|
+| String    | u        | urn:dslforum-org:service:X_AVM-DE_Storage:1 |
+
+## Syntax
+```powershell
+Set-AvmStorageSmbServer
+    [-Insecure]
+    [-RemoteAccess]
+    [-Url <String>]
+    [-Port <Ushort>]
+    [-Credential <PSCredential>]
+    [-NewSMBEnable <Boolean>]
+```
+## Examples
+### Example 1
+This example describes how to run the command using a valid certificate and remote access.
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    RemoteAccess = $true
+    Url = "https://myfritzaddress12.myfritz.net"
+    Port = 443
+    Credential = $Credential
+    NewSMBEnable = 0
+}
+
+Set-AvmStorageSmbServer @splatParameters
+```
+
+### Example 2
+This example describes how to run the command using local connection with a valid certificate.
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    Url = "https://fritz.box"
+    Port = 49443
+    Credential = $Credential
+    NewSMBEnable = 0
+}
+
+Set-AvmStorageSmbServer @splatParameters
+```
+IP address can be used instead of DNS name.
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    Url = "https://192.168.178.1"
+    Port = 49443
+    Credential = $Credential
+    NewSMBEnable = 0
+}
+
+Set-AvmStorageSmbServer @splatParameters
+```
+
+### Example 3
+This example describes how to run the command using local connection without a valid certificate.
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    Insecure = $true
+    Url = "http://fritz.box"
+    Port = 49000
+    Credential = $Credential
+    NewSMBEnable = 0
+}
+
+Set-AvmStorageSmbServer @splatParameters
+```
+IP address can be used instead of DNS name.
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    Insecure = $true
+    Url = "http://192.168.178.1"
+    Port = 49000
+    Credential = $Credential
+    NewSMBEnable = 0
+}
+
+Set-AvmStorageSmbServer @splatParameters
+```
