@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetState  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️ / 🖴 / 🏠
 
 ## Description
 This function returns the current 2-Factor-Authentication state.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Output:**  
@@ -21,6 +21,7 @@ This function returns the current 2-Factor-Authentication state.
 Get-AvmAuthState
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

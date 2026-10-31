@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetConfigPassword  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️ / 🖴 / 🏠
 
 ## Description
 This function changes the password of the current user (needs up to 20 seconds).  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function changes the password of the current user (needs up to 20 seconds).
 Set-AvmConfigPassword
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
@@ -44,7 +45,7 @@ $splatParameters = @{
     Url = "https://myfritzaddress12.myfritz.net"
     Port = 443
     Credential = $Credential
-    NewPassword = $NewPasword
+    NewPassword = $NewPassword
 }
 
 Set-AvmConfigPassword @splatParameters
@@ -60,7 +61,7 @@ $splatParameters = @{
     Url = "https://fritz.box"
     Port = 49443
     Credential = $Credential
-    NewPassword = $NewPasword
+    NewPassword = $NewPassword
 }
 
 Set-AvmConfigPassword @splatParameters
@@ -74,7 +75,7 @@ $splatParameters = @{
     Url = "https://192.168.178.1"
     Port = 49443
     Credential = $Credential
-    NewPassword = $NewPasword
+    NewPassword = $NewPassword
 }
 
 Set-AvmConfigPassword @splatParameters
@@ -91,7 +92,7 @@ $splatParameters = @{
     Url = "http://fritz.box"
     Port = 49000
     Credential = $Credential
-    NewPassword = $NewPasword
+    NewPassword = $NewPassword
 }
 
 Set-AvmConfigPassword @splatParameters
@@ -106,7 +107,7 @@ $splatParameters = @{
     Url = "http://192.168.178.1"
     Port = 49000
     Credential = $Credential
-    NewPassword = $NewPasword
+    NewPassword = $NewPassword
 }
 
 Set-AvmConfigPassword @splatParameters

@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_SetTR069Enable  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function enables or disables the management servers TR069.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function enables or disables the management servers TR069.
 Enable-AvmMgmtSrvrTr069
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

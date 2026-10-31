@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetSwitch  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / 🏠
 
 ## Description
-This function returns allows to configure the state of the socket (not heaters!).  
+This function switches the state of a smart plug (not heaters!).  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ This function returns allows to configure the state of the socket (not heaters!)
 Switch-AvmHomeautoDevice
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

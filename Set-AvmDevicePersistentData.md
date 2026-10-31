@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetPersistentData  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets device persistent data.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function sets device persistent data.
 Set-AvmDevicePersistentData
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

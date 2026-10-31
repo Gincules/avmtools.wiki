@@ -2,12 +2,12 @@
 ## Synopsis
 Action: DisallowWANAccessByIP  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: 🚫  
 Required rights: 🔧 / ⚙️
 
 ## Description
 This function disallows WAN access of a LAN device. Have in mind that even if the NewDisallow state is set to 0 the LAN device may still have no WAN access due to its filter profile. Setting the NewDisallow state is an asynchronous process, therefore it may need some time to take effect.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ This function disallows WAN access of a LAN device. Have in mind that even if th
 Deny-AvmHostFilterWanAccessByIp
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

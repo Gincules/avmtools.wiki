@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetDefaultConnectionService  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets the default connection service.
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function sets the default connection service.
 Set-AvmRoutingConnectionService
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

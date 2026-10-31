@@ -2,7 +2,6 @@
 ## Synopsis
 Action: GetStatusInfo  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 

@@ -2,12 +2,12 @@
 ## Synopsis
 Action: NewFilelinkEntry  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧 / 🖴
 
 ## Description
 This function creates a new filelink entry.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -30,6 +30,7 @@ This function creates a new filelink entry.
 New-AvmFilelinkEntry
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

@@ -2,12 +2,12 @@
 ## Synopsis
 Action: ForceTermination  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function forces devices WAN IP termination.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Output:**  
@@ -20,6 +20,7 @@ This function forces devices WAN IP termination.
 Stop-AvmIpConnection
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

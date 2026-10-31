@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetConfigByIndex  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ☎️
 
 ## Description
 This function sets config by index. If the given index addresses an existing account the configuration is changed. If the index addresses a new account and the index is OntelNumberOfEntries + 1 then a new account is generated.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -33,6 +33,7 @@ This function sets config by index. If the given index addresses an existing acc
 Enable-AvmOnTelConfigByIndex
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

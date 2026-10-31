@@ -2,7 +2,6 @@
 ## Synopsis
 Action: GetGenericDeviceInfos  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / 🏠
 

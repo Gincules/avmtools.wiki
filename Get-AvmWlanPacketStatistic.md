@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetPacketStatistics  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function returns devices Wi-Fi packet statistics.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -25,6 +25,7 @@ Get-AvmWlanPacketStatistic
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

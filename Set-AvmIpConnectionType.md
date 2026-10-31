@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetConnectionType  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets the connection type.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function sets the connection type.
 Set-AvmIpConnectionType
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

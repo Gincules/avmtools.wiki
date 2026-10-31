@@ -2,13 +2,13 @@
 ## Synopsis
 Action: SetEnableByIndex  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ☎️
 
 ## Description
 This function is used to trigger the telephone book synchronization manually. The synchronization starts if switching from false to true. After enabling, the synchronization is automatically started periodically once within 24 hours.  
 All accounts are triggered to check for updates on COMS by invoking this action. If the revision has not increased, no synchronization will be made.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -29,6 +29,7 @@ All accounts are triggered to check for updates on COMS by invoking this action.
 Enable-AvmOnTelByIndex
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

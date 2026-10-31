@@ -2,39 +2,42 @@
 ## Synopsis
 Action: SetIPInterface  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function sets the state variable values of the IP interface.  
+This function sets the IP address and subnet mask of the LAN interface. Only `NewEnable = 1` and `NewIPAddressingType = "Static"` are supported by FRITZ!OS.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
-| Data type | Variable            | Example or Description         |
-|-----------|---------------------|--------------------------------|
-| Boolean   | NewEnable           | 0 (only true supported)        |
-| String    | NewIPAddress        | `10.254.254.254`               |
-| String    | NewSubnetMask       | `255.0.0.0`                    |
-| String    | NewIPAddressingType | Static (only Static supported) |
+| Data type | Variable            | Example or Description                              |
+|-----------|---------------------|-----------------------------------------------------|
+| Byte      | NewEnable           | `1 = enabled, 0 = disabled` *(optional, default 1)* |
+| String    | NewIPAddress        | 192.168.178.2                                       |
+| String    | NewSubnetMask       | 255.255.255.0                                       |
+| String    | NewIPAddressingType | 192.168.178.2 *(optional, default "Static")*        |
 
 <br />
 
 **Output:**  
-| Data type | Variable      | Example                                            |
-|-----------|---------------|----------------------------------------------------|
-| String    | u             | urn:dslforum-org:service:LANHostConfigManagement:1 |
+| Data type | Variable | Example                                            |
+|-----------|----------|----------------------------------------------------|
+| String    | u        | urn:dslforum-org:service:LANHostConfigManagement:1 |
 
 ## Syntax
 ```powershell
 Set-AvmLanInterfaceIp
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-NewEnable <Byte>]
     [-NewIPAddress <String>]
     [-NewSubnetMask <String>]
+    [-NewIPAddressingType <String>]
 ```
 ## Examples
 ### Example 1
@@ -47,8 +50,10 @@ $splatParameters = @{
     Url = "https://myfritzaddress12.myfritz.net"
     Port = 443
     Credential = $Credential
-    NewIPAddress = "123.123.123.123"
-    NewSubnetMask = "255.255.255.252"
+    NewEnable = 1
+    NewIPAddress = "192.168.178.2"
+    NewSubnetMask = "255.255.255.0"
+    NewIPAddressingType = "192.168.178.2"
 }
 
 Set-AvmLanInterfaceIp @splatParameters
@@ -63,8 +68,10 @@ $splatParameters = @{
     Url = "https://fritz.box"
     Port = 49443
     Credential = $Credential
-    NewIPAddress = "123.123.123.123"
-    NewSubnetMask = "255.255.255.252"
+    NewEnable = 1
+    NewIPAddress = "192.168.178.2"
+    NewSubnetMask = "255.255.255.0"
+    NewIPAddressingType = "192.168.178.2"
 }
 
 Set-AvmLanInterfaceIp @splatParameters
@@ -77,8 +84,10 @@ $splatParameters = @{
     Url = "https://192.168.178.1"
     Port = 49443
     Credential = $Credential
-    NewIPAddress = "123.123.123.123"
-    NewSubnetMask = "255.255.255.252"
+    NewEnable = 1
+    NewIPAddress = "192.168.178.2"
+    NewSubnetMask = "255.255.255.0"
+    NewIPAddressingType = "192.168.178.2"
 }
 
 Set-AvmLanInterfaceIp @splatParameters
@@ -94,8 +103,10 @@ $splatParameters = @{
     Url = "http://fritz.box"
     Port = 49000
     Credential = $Credential
-    NewIPAddress = "123.123.123.123"
-    NewSubnetMask = "255.255.255.252"
+    NewEnable = 1
+    NewIPAddress = "192.168.178.2"
+    NewSubnetMask = "255.255.255.0"
+    NewIPAddressingType = "192.168.178.2"
 }
 
 Set-AvmLanInterfaceIp @splatParameters
@@ -109,9 +120,33 @@ $splatParameters = @{
     Url = "http://192.168.178.1"
     Port = 49000
     Credential = $Credential
-    NewIPAddress = "123.123.123.123"
-    NewSubnetMask = "255.255.255.252"
+    NewEnable = 1
+    NewIPAddress = "192.168.178.2"
+    NewSubnetMask = "255.255.255.0"
+    NewIPAddressingType = "192.168.178.2"
 }
 
 Set-AvmLanInterfaceIp @splatParameters
+```
+
+### Example 4
+This example describes how to run the command with a second factor when the FRITZ!Box answers with UPnP error 866 (second factor required).
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    Url = "https://fritz.box"
+    Port = 49443
+    Credential = $Credential
+    NewEnable = 1
+    NewIPAddress = "192.168.178.2"
+    NewSubnetMask = "255.255.255.0"
+    NewIPAddressingType = "192.168.178.2"
+}
+
+$Auth = Set-AvmAuthConfig -Url $splatParameters.Url -Port $splatParameters.Port -Credential $Credential -NewAction start
+# confirm on the FRITZ!Box as described in $Auth.NewMethods, then poll until NewState is 'authenticated'
+Get-AvmAuthState -Url $splatParameters.Url -Port $splatParameters.Port -Credential $Credential -Token $Auth.NewToken
+
+Set-AvmLanInterfaceIp @splatParameters -Token $Auth.NewToken
 ```

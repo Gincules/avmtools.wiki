@@ -2,7 +2,6 @@
 ## Synopsis
 Action: X_AVM-DE_SetWPSConfig  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ⚙️
 
@@ -10,6 +9,8 @@ Required rights: ⚙️
 This function sets WPS config.  
 WPS is supported with Push Button Configuration. WPS is only supported for either access points or guest access points.  
 WPS is not supported for both types of access points in parallel.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -30,9 +31,11 @@ WPS is not supported for both types of access points in parallel.
 Set-AvmWlanWpsConfig
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewWPSMode <String>]
 ```
 ## Examples

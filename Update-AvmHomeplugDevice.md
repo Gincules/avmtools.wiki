@@ -2,12 +2,12 @@
 ## Synopsis
 Action: DeviceDoUpdate  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️
 
 ## Description
 This function starts a homeplug device update.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function starts a homeplug device update.
 Update-AvmHomeplugDevice
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

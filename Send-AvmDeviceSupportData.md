@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_SendSupportData  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function initiate the creation of support data that will be sent to AVM support.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 The NewSupportDataMode parameter can be set to "normal" in order to send the support data from this device. If it's necessary to send the support data from the complete mesh system set the mode to "mesh". If the mode "mesh" is not supported by the device the "normal" support data will be sent.  
 <br />
@@ -31,6 +31,7 @@ Only one Support Data process is allowed to run. Before request this action chec
 Send-AvmDeviceSupportData
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

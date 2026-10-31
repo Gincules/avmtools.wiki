@@ -2,7 +2,6 @@
 ## Synopsis
 Action: SetConfig  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
@@ -13,6 +12,7 @@ The argument Username may be an username or an email address.
 The argument Port value must be in the ranges 1 - 65535.  
 A disabled user with the matching name will be enabled.  
 An existing user which has been used last for this service can be renamed by this action.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -35,6 +35,7 @@ An existing user which has been used last for this service can be renamed by thi
 Set-AvmRemoteAccessConfig
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

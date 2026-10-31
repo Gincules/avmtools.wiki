@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetEnable  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ☎️
 
 ## Description
 This function enables or disables telephone answering machine.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ This function enables or disables telephone answering machine.
 Enable-AvmTam
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

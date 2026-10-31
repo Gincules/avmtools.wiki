@@ -2,12 +2,12 @@
 ## Synopsis
 Action: RequestConnection  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function requests devices WAN IP connection.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Output:**  
@@ -20,6 +20,7 @@ This function requests devices WAN IP connection.
 Start-AvmIpConnection
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

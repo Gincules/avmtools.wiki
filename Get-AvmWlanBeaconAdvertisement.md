@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetBeaconAdvertisement  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function returns if beacon advertisement is enabled.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -24,6 +24,7 @@ Get-AvmWlanBeaconAdvertisement
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

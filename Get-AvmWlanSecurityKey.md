@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetSecurityKeys  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ⚙️
 
 ## Description
 This function returns security key information. Since WEP is deprecated, the WEPKey variables are always empty. 
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -29,6 +29,7 @@ Get-AvmWlanSecurityKey
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

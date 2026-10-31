@@ -2,12 +2,12 @@
 ## Synopsis
 Action: ResetEvent  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: 🚫  
 Required rights: 🔧
 
 ## Description
 This function reset an event specified by a event ID. If more than one event with the same ID exist, only one event is reset.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function reset an event specified by a event ID. If more than one event wit
 Reset-AvmEvent
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

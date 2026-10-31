@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_HostDoUpdate  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️
 
 ## Description
 This function updates a host by MAC address.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function updates a host by MAC address.
 Update-AvmHost
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

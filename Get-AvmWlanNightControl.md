@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_GetNightControl  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: −
 
 ## Description
 This function returns device night control settings.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -25,6 +25,7 @@ Get-AvmWlanNightControl
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

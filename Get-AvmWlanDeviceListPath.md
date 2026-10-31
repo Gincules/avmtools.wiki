@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_GetWLANDeviceListPath  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function returns an URL path to fetch a WIFI device list of all connected devices as an XML document.  
+This function returns a URL path to fetch a Wi-Fi device list of all connected devices as an XML document.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -24,6 +24,7 @@ Get-AvmWlanDeviceListPath
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

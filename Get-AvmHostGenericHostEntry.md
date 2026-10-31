@@ -2,7 +2,6 @@
 ## Synopsis
 Action: GetGenericHostEntry  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: −
 

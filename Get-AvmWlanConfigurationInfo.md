@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetInfo  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️
 
 ## Description
 This function returns basic Wi-Fi information.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -41,6 +41,7 @@ Get-AvmWlanConfigurationInfo
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

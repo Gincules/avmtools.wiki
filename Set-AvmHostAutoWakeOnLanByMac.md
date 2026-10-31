@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_SetAutoWakeOnLANByMACAddress  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️ / 🖴 / 🏠
 
 ## Description
 This function sets a device auto wake on LAN by MAC address.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ This function sets a device auto wake on LAN by MAC address.
 Set-AvmHostAutoWakeOnLanByMac
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

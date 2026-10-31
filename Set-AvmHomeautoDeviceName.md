@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetDeviceName  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ⚙️
 
 ## Description
 This function allows to set the name of a smart home device (physical device, group or template).  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ This function allows to set the name of a smart home device (physical device, gr
 Set-AvmHomeautoDeviceName
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

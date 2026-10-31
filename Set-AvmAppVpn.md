@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetAppVPN  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function configures a VPN (IPsec) access for the app instance. Every app instance can have at most only one VPN access configuration. In case a VPN access already exists for the app instance, the old configuration is overwritten. In case a VPN access already exists and all IPSec parameter are empty, the existing VPN configuration will be deleted.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 **NOTE:** an app instance never has any configuration rights, so **box user credentials must be used** for TR-064 authentication to perform this action.  
 <br />
@@ -33,6 +33,7 @@ This function configures a VPN (IPsec) access for the app instance. Every app in
 Set-AvmAppVpn
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

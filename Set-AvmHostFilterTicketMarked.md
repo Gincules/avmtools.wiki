@@ -2,7 +2,6 @@
 ## Synopsis
 Action: MarkTicketResponse  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: 🚫  
 Required rights: 🔧 / ⚙️
 
@@ -11,6 +10,7 @@ This function returns a TicketID and set their state to **marked**. Only **unmar
 The number of TicketIDs which can be **marked** at the same time is limited to 10.  
 If the return code 714 is retrieved, no **unmarked** TicketID is available.  
 If a new TicketID is needed, it is necessary to discard all (old) TicketIDs (see Update-AvmHostFilterTickets) or activate at least one of them.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Output:**  
@@ -24,6 +24,7 @@ If a new TicketID is needed, it is necessary to discard all (old) TicketIDs (see
 Set-AvmHostFilterTicketMarked
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

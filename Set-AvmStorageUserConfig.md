@@ -2,13 +2,13 @@
 ## Synopsis
 Action: SetUserConfig  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets devices storage user configuration.  
 If no user with the name “ftpuser” exists, internal error status code should be retrieved. Allowed characters for Password are all ASCII characters with decimal values from 32 to 126. The length of Password may be from 1 to 32 characters and the string “nil” is not allowed. If Enable is 0, X_AVM-DE_NetworkAccessReadOnly will always be set to 1.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -30,6 +30,7 @@ If no user with the name “ftpuser” exists, internal error status code should
 Set-AvmStorageUserConfig
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

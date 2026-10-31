@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetFilelinkEntry  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧 / 🖴
 
 ## Description
 This function changes a filelink entry selected by ID.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -29,6 +29,7 @@ This function changes a filelink entry selected by ID.
 Set-AvmFilelinkEntry
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

@@ -2,12 +2,13 @@
 ## Synopsis
 Action: SetChannel  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function sets devices WiFi channel.  
+This function sets the device's Wi-Fi channel.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -27,9 +28,11 @@ This function sets devices WiFi channel.
 Set-AvmWlanChannel
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewChannel <Byte>]
 ```
 ## Examples

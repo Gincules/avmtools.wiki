@@ -2,12 +2,11 @@
 ## Synopsis
 Action: GetInfo  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function returns management server informations.  
+This function returns management server information.  
 <br />
 
 **Output:**  

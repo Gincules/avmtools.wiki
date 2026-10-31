@@ -2,12 +2,11 @@
 ## Synopsis
 Action: GetInfo  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function returns LAN host config managment information.  
+This function returns LAN host config management information.  
 <br />
 
 **Output:**  

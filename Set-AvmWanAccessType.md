@@ -2,13 +2,13 @@
 ## Synopsis
 Action: X_AVM-DE_SetWANAccessType  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets the WAN access type.  
-AccessType "DSL" is always the external type, not mistaken with WANAccessType parameter, which has additonal X_AVM-DE_Fiber, X_AVMDE_UMTS, X_AVM-DE_Cable, X_AVM-DE_LTE as possible values.  
+AccessType "DSL" is always the external type, not to be mistaken with the WANAccessType parameter, which has additional X_AVM-DE_Fiber, X_AVM-DE_UMTS, X_AVM-DE_Cable, X_AVM-DE_LTE as possible values.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ AccessType "DSL" is always the external type, not mistaken with WANAccessType pa
 Set-AvmWanAccessType
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

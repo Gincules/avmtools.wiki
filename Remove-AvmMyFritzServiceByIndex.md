@@ -2,12 +2,12 @@
 ## Synopsis
 Action: DeleteServiceByIndex  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️
 
 ## Description
 This function deletes a MyFritz port entry by index.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function deletes a MyFritz port entry by index.
 Remove-AvmMyFritzServiceByIndex
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

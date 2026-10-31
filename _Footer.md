@@ -1,1 +1,1 @@
-Copyright ©️ 2020 Gincules. All rights reserved.
+Copyright ©️ 2020 chikenborgir. All rights reserved.

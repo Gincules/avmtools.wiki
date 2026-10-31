@@ -2,12 +2,12 @@
 ## Synopsis
 Action: ConfigurationStarted  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function starts device configuration.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function starts device configuration.
 Start-AvmDeviceConfiguration
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

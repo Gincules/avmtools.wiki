@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetNTPServers  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets devices NTP servers. Both entries are required or FRITZ!Box returns exception. You can only remove entries manually or overwrite them with valid values.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -28,6 +28,7 @@ This function sets devices NTP servers. Both entries are required or FRITZ!Box r
 Set-AvmTimeNtpServer
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

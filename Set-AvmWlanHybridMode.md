@@ -2,12 +2,13 @@
 ## Synopsis
 Action: X_AVM-DE_SetWLANHybridMode  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function enables or disables devices WiFi hybrid mode.  
+This function enables or disables the device's Wi-Fi hybrid mode.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -35,9 +36,11 @@ This function enables or disables devices WiFi hybrid mode.
 Set-AvmWlanHybridMode
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewEnable <Boolean>]
     [-NewBeaconType <String>]
     [-NewKeyPassphrase <SecureString>]

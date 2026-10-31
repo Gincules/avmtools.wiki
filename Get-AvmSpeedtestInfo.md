@@ -2,12 +2,11 @@
 ## Synopsis
 Action: GetInfo  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
-Remote access: 🚫  
+Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function returns  
+This function returns the speed test server configuration (enabled protocols and ports).  
 <br />
 
 **Output:**  
@@ -27,12 +26,28 @@ This function returns
 ```powershell
 Get-AvmSpeedtestInfo
     [-Insecure]
+    [-RemoteAccess]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
 ```
 ## Examples
 ### Example 1
+This example describes how to run the command using a valid certificate and remote access.
+```powershell
+[PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
+
+$splatParameters = @{
+    RemoteAccess = $true
+    Url = "https://myfritzaddress12.myfritz.net"
+    Port = 443
+    Credential = $Credential
+}
+
+Get-AvmSpeedtestInfo @splatParameters
+```
+
+### Example 2
 This example describes how to run the command using local connection with a valid certificate.
 ```powershell
 [PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"
@@ -58,7 +73,7 @@ $splatParameters = @{
 Get-AvmSpeedtestInfo @splatParameters
 ```
 
-### Example 2
+### Example 3
 This example describes how to run the command using local connection without a valid certificate.
 ```powershell
 [PSCredential]$Credential = Import-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"

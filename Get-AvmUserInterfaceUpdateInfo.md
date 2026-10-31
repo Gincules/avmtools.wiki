@@ -2,7 +2,6 @@
 ## Synopsis
 Action: X_AVM-DE_GetInfo  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 

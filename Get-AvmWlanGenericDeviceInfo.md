@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetGenericAssociatedDeviceInfo  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️
 
 ## Description
-This function returns generic associated WiFi device info.  
+This function returns generic associated Wi-Fi device info.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -35,6 +35,7 @@ Get-AvmWlanGenericDeviceInfo
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewAssociatedDeviceIndex <Ushort>]
 ```
 ## Examples

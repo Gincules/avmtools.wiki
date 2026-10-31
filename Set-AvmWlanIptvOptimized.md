@@ -2,12 +2,13 @@
 ## Synopsis
 Action: X_AVM-DE_SetIPTVOptimized  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function enables or disables IP TV optimize.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -27,9 +28,11 @@ This function enables or disables IP TV optimize.
 Set-AvmWlanIptvOptimized
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewIPTVoptimize <Boolean>]
 ```
 ## Examples

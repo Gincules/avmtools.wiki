@@ -2,12 +2,12 @@
 ## Synopsis
 Action: RegisterApp  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: 🚫  
 Required rights: 🔧 / ☎️ / 🖴 / 🏠
 
 ## Description
 This function returns registers a new app instance. A new app instance is created if an app instance with identifier AppId does not already exists. Otherwise the existing app instance is overwritten (any VoIP and VPN configuration of this app instance is deleted).  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 In case NewAppInternetRights is true and the app instance will get access rights from the internet and new port forwardings must be (automatically) activated (e.g. for HTTPS and FTP) configuration rights (write access) are required.  
 <br />
@@ -40,6 +40,7 @@ The effective access rights of the app instance are determined by the intersecti
 Register-AvmApp
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

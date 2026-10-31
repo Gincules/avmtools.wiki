@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetSubnetMask  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets the subnet mask of the subnet managed by this DHCP server in the context of the LANDevice.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -27,6 +27,7 @@ This function sets the subnet mask of the subnet managed by this DHCP server in 
 Set-AvmLanSubnetMask
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

@@ -1,7 +1,7 @@
 ### Credential file
 I also recommend to create a credential file to automate your commands  
   
-![PowerShell Credentials](https://github.com/Gincules/avmtools/blob/main/docs/img/en_configuration_credentials.png?raw=true)  
+![PowerShell Credentials](https://github.com/chikenborgir/avmtools/blob/main/docs/img/en_configuration_credentials.png?raw=true)  
 ``` powershell
 $Credential = Get-Credential
 $Credential | Export-Clixml -Path "${env:APPDATA}\PScred\avmtools-credential.xml"

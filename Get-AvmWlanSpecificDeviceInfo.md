@@ -2,12 +2,12 @@
 ## Synopsis
 Action: GetSpecificAssociatedDeviceInfo  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️
 
 ## Description
 This function returns specific associated device info by MAC address.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -34,6 +34,7 @@ Get-AvmWlanSpecificDeviceInfo
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewAssociatedDeviceMACAddress <String>]
 ```
 ## Examples

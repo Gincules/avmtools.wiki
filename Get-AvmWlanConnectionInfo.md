@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_GetWLANConnectionInfo  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: −
 
 ## Description
 This function returns information about the Wi-Fi connection of the requesting Wi-Fi host device. If the device is not directly connected to any of the access points, the status code 714 (no such entry in array) will be returned.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -34,6 +34,7 @@ Get-AvmWlanConnectionInfo
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_GetConfigFile  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function uses the given password to offer an encrypted password file to be downloaded at the given URL.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 The URL is secured by SSL (https://) using the TR-064 SSL certificate.  
 The URL is secured by Digest authorization using the currently active username and password of the TR-064 service.  
@@ -33,6 +33,7 @@ The URL is valid for less than 30 seconds.
 Get-AvmDeviceConfigFile
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_GetSpecificAssociatedDeviceInfoByIp  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️
 
 ## Description
 This function returns specific associated device information by IP address.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -34,6 +34,7 @@ Get-AvmWlanSpecificDeviceInfoByIp
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewAssociatedDeviceIPAddress <String>]
 ```
 ## Examples

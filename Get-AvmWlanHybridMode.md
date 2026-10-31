@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_GetWLANHybridMode  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function returns informations about the WLAN-Mode access.  
+This function returns information about the WLAN hybrid mode.  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Output:**  
@@ -32,6 +32,7 @@ Get-AvmWlanHybridMode
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
 ```
 ## Examples
 ### Example 1

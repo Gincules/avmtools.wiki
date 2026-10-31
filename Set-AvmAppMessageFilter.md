@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetAppMessageFilter  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️ / 🖴 / 🏠
 
 ## Description
 This function can add multiple message filters of different types to each app instance. If an app instance already contains a filter with the same type, it is overwritten. A filter consists of the type and a list of filter criteria. If an empty list of filter criteria is passed, the filter of this type is completely removed from the app configuration  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 The security context of this action must belong to an app instance. The app instance of the security context must the same as the one identified by the parameter NewAppId.  
 <br />
@@ -31,6 +31,7 @@ The security context of this action must belong to an app instance. The app inst
 Set-AvmAppMessageFilter
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

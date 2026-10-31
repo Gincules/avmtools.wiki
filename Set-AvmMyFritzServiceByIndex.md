@@ -1,13 +1,13 @@
-# Get-AvmMyFritzServiceByIndex
+# Set-AvmMyFritzServiceByIndex
 ## Synopsis
 Action: SetServiceByIndex  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️
 
 ## Description
 This function adds a new entry to the list of MyFRITZ! services or change an existing entry in the list of MyFRITZ! Services.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 The list of services may be reordered after a change. Clients can only add services for themselves(their IP address).
 <br />
@@ -37,9 +37,10 @@ The list of services may be reordered after a change. Clients can only add servi
 
 ## Syntax
 ```powershell
-Get-AvmMyFritzServiceByIndex
+Set-AvmMyFritzServiceByIndex
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
@@ -76,7 +77,7 @@ $splatParameters = @{
     NewHostName = "ubuntuserver"
 }
 
-Get-AvmMyFritzServiceByIndex @splatParameters
+Set-AvmMyFritzServiceByIndex @splatParameters
 ```
 
 ### Example 2
@@ -97,7 +98,7 @@ $splatParameters = @{
     NewHostName = "ubuntuserver"
 }
 
-Get-AvmMyFritzServiceByIndex @splatParameters
+Set-AvmMyFritzServiceByIndex @splatParameters
 ```
 IP address can be used instead of DNS name.
 ```powershell
@@ -116,7 +117,7 @@ $splatParameters = @{
     NewHostName = "ubuntuserver"
 }
 
-Get-AvmMyFritzServiceByIndex @splatParameters
+Set-AvmMyFritzServiceByIndex @splatParameters
 ```
 
 ### Example 3
@@ -138,7 +139,7 @@ $splatParameters = @{
     NewHostName = "ubuntuserver"
 }
 
-Get-AvmMyFritzServiceByIndex @splatParameters
+Set-AvmMyFritzServiceByIndex @splatParameters
 ```
 IP address can be used instead of DNS name.
 ```powershell
@@ -158,5 +159,5 @@ $splatParameters = @{
     NewHostName = "ubuntuserver"
 }
 
-Get-AvmMyFritzServiceByIndex @splatParameters
+Set-AvmMyFritzServiceByIndex @splatParameters
 ```

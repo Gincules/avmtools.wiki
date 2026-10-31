@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_SetConfigFile  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function needs both arguments. The password can be empty. The URL shall use http or https protocol and shall not be secured by Basic or Digest authorization. It also shall be accessible when the action is called and may have the following format:  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 `http[s]://subdomain.domain.country[:port][/resource]`   
 <br />
@@ -34,6 +34,7 @@ This function needs both arguments. The password can be empty. The URL shall use
 Set-AvmDeviceConfigFile
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

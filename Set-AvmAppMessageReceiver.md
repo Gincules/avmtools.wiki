@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetAppMessageReceiver  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: 🚫  
 Required rights: 🔧 / ⚙️ / ☎️ / 🖴 / 🏠
 
 ## Description
 This function configures of a message receiver for the app instance. Every app instance can have at most only one message receiver configuration. In case a message receiver already exists for the app instance, the old configuration is overwritten (deleted).  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 The security context of this action **must belong to an app instance**. The app instance of the security context must the same as the one identified by the parameter NewAppId.  
 <br />
@@ -34,6 +34,7 @@ The security context of this action **must belong to an app instance**. The app 
 Set-AvmAppMessageReceiver
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

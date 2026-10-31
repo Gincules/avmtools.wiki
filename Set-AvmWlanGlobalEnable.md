@@ -2,12 +2,13 @@
 ## Synopsis
 Action: X_AVM-DE_SetWLANGlobalEnable  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ⚙️
 
 ## Description
-This function enables or disables devices WiFi. WLAN as if pushing the WLAN-button on the CPE device.  
+This function enables or disables the device's Wi-Fi globally, as if pushing the WLAN button on the CPE device.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
+Use `-WlanInstance` (alias `-w`) to select the Wi-Fi network: `1` = 2.4 GHz, `2` = 5 GHz, `3` = guest network (default `1`).  
 <br />
 
 **Input:**  
@@ -27,9 +28,11 @@ This function enables or disables devices WiFi. WLAN as if pushing the WLAN-butt
 Set-AvmWlanGlobalEnable
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
+    [-WlanInstance <Byte>]
     [-NewWLANGlobalEnable <Boolean>
 ```
 ## Examples

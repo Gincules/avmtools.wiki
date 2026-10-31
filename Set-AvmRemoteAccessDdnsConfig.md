@@ -1,19 +1,19 @@
-# Enable-AvmRemoteAccess
+# Set-AvmRemoteAccessDdnsConfig
 ## Synopsis
 Action: SetDDNSConfig  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets devices dyn-DNS configuration.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
 | Data type    | Variable        | Example or Description                                        |
 |--------------|-----------------|---------------------------------------------------------------|
-| Boolean      | NewEnable       | 1                                                             |
+| Boolean      | NewEnabled      | 1                                                             |
 | String       | NewProviderName | User-defined                                                  |
 | String       | NewUpdateURL    | `https://freedns.afraid.org/dynamic/update.php?1a2b3c4d5e6f=` |
 | String       | NewServerIPv4   |                                                               |
@@ -32,9 +32,10 @@ This function sets devices dyn-DNS configuration.
 
 ## Syntax
 ```powershell
-Enable-AvmRemoteAccess
+Set-AvmRemoteAccessDdnsConfig
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
@@ -69,7 +70,7 @@ $splatParameters = @{
     NewMode = "ddns_v4"
 }
 
-Enable-AvmRemoteAccess @splatParameters
+Set-AvmRemoteAccessDdnsConfig @splatParameters
 ```
 
 ### Example 2
@@ -91,7 +92,7 @@ $splatParameters = @{
     NewMode = "ddns_v4"
 }
 
-Enable-AvmRemoteAccess @splatParameters
+Set-AvmRemoteAccessDdnsConfig @splatParameters
 ```
 IP address can be used instead of DNS name.
 ```powershell
@@ -111,7 +112,7 @@ $splatParameters = @{
     NewMode = "ddns_v4"
 }
 
-Enable-AvmRemoteAccess @splatParameters
+Set-AvmRemoteAccessDdnsConfig @splatParameters
 ```
 
 ### Example 3
@@ -134,7 +135,7 @@ $splatParameters = @{
     NewMode = "ddns_v4"
 }
 
-Enable-AvmRemoteAccess @splatParameters
+Set-AvmRemoteAccessDdnsConfig @splatParameters
 ```
 IP address can be used instead of DNS name.
 ```powershell
@@ -155,5 +156,5 @@ $splatParameters = @{
     NewMode = "ddns_v4"
 }
 
-Enable-AvmRemoteAccess @splatParameters
+Set-AvmRemoteAccessDdnsConfig @splatParameters
 ```

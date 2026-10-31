@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_HostsCheckUpdate  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️
 
 ## Description
 This function checks for host updates.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Output:**  
@@ -20,6 +20,7 @@ This function checks for host updates.
 Find-AvmHostUpdate
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

@@ -1,13 +1,13 @@
-# Enable-AvmLanConfig
+# Enable-AvmLanInterface
 ## Synopsis
 Action: SetEnable  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
-This function enables LAN ethernet interface config. Writeable but internally ignored.  
+This function enables the LAN Ethernet interface. The value is writable but internally ignored by FRITZ!OS.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -24,9 +24,10 @@ This function enables LAN ethernet interface config. Writeable but internally ig
 
 ## Syntax
 ```powershell
-Enable-AvmLanConfig
+Enable-AvmLanInterface
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
@@ -46,7 +47,7 @@ $splatParameters = @{
     NewEnable = 1
 }
 
-Enable-AvmLanConfig @splatParameters
+Enable-AvmLanInterface @splatParameters
 ```
 
 ### Example 2
@@ -61,7 +62,7 @@ $splatParameters = @{
     NewEnable = 1
 }
 
-Enable-AvmLanConfig @splatParameters
+Enable-AvmLanInterface @splatParameters
 ```
 IP address can be used instead of DNS name.
 ```powershell
@@ -74,7 +75,7 @@ $splatParameters = @{
     NewEnable = 1
 }
 
-Enable-AvmLanConfig @splatParameters
+Enable-AvmLanInterface @splatParameters
 ```
 
 ### Example 3
@@ -90,7 +91,7 @@ $splatParameters = @{
     NewEnable = 1
 }
 
-Enable-AvmLanConfig @splatParameters
+Enable-AvmLanInterface @splatParameters
 ```
 IP address can be used instead of DNS name.
 ```powershell
@@ -104,5 +105,5 @@ $splatParameters = @{
     NewEnable = 1
 }
 
-Enable-AvmLanConfig @splatParameters
+Enable-AvmLanInterface @splatParameters
 ```

@@ -2,12 +2,12 @@
 ## Synopsis
 Action: X_AVM-DE_CreateUrlSID  
 Available on: ✅ FRITZ!Box / ✅ FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: 🔧 / ⚙️ / ☎️ / 🖴 / 🏠
 
 ## Description
 This function generates a temporary URL session ID. The session ID is need for accessing URLs like phone book, call list, FAX message, answering machine messages or phone book images.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Output:**  
@@ -21,6 +21,7 @@ This function generates a temporary URL session ID. The session ID is need for a
 New-AvmDeviceUrlSid
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

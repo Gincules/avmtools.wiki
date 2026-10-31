@@ -2,13 +2,13 @@
 ## Synopsis
 Action: MarkMessage  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ☎️
 
 ## Description
 This function marks a specified message as read. A specific TAM is selected by Index.  
 The Index field from a message in the MessageList should be taken for the MessageIndex to select a specific message. If the MarkedAsRead state variable is set to 1, the message is marked as read, when it is 0, the message is marked as unread. The default value is 1 to guarantee downward compatibility to older clients.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -30,6 +30,7 @@ The Index field from a message in the MessageList should be taken for the Messag
 Set-AvmTamMarkMessage
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

@@ -2,13 +2,13 @@
 ## Synopsis
 Action: DeleteMessage  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ✅  
 Remote access: ✅  
 Required rights: ☎️
 
 ## Description
 This function deletes a specified message. A specific TAM is selected by Index.  
 The Index field from a message in the MessageList should be taken for the MessageIndex to select a specific message.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -29,6 +29,7 @@ The Index field from a message in the MessageList should be taken for the Messag
 Remove-AvmTamMessage
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]

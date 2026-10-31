@@ -2,12 +2,12 @@
 ## Synopsis
 Action: SetPeriodicInform  
 Available on: ✅ FRITZ!Box / 🚫 FRITZ!Repeater  
-Status: ⚠️  
 Remote access: ✅  
 Required rights: 🔧
 
 ## Description
 This function sets the management servers periodic inform parameters.  
+Supports second-factor authentication via `-Token` (alias `-t`), see [[Using-avmtools]].  
 <br />
 
 **Input:**  
@@ -29,6 +29,7 @@ This function sets the management servers periodic inform parameters.
 Set-AvmMgmtSrvrPeriodicInform
     [-Insecure]
     [-RemoteAccess]
+    [-Token <String>]
     [-Url <String>]
     [-Port <Ushort>]
     [-Credential <PSCredential>]
